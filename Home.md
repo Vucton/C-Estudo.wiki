@@ -1,0 +1,1 @@
+Esse repositorio está diretamente relacionado e unicamente para meus estudos da linguagem C
